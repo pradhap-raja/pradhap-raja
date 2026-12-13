@@ -16,7 +16,7 @@ Building scalable enterprise web applications with **ASP.NET Core MVC** and expl
 
 - 🎓 Pursuing **B.E. in Computer Science and Engineering** at **Anna University, Tiruchirappalli** *(Class of 2029)*
 - 🏅 Graduated with a **Diploma in Computer Engineering** *(9.3 / 10 CGPA)*
-- 💻 Experienced in full-stack development across **C# / ASP.NET Core MVC** and **Java / JSP**, backed by relational databases (**SQL Server** & **MySQL**)
+- 💻 Experienced in software development across **C# / ASP.NET Core MVC** and , backed by relational databases (**SQL Server** & **MySQL**)
 - 🔐 Passionate about **applied cryptography**, **access control**, and **clean software architecture**
 - 🚀 Currently seeking **Software Development Internships** and collaborative open-source or full-stack projects
 
@@ -26,8 +26,8 @@ Building scalable enterprise web applications with **ASP.NET Core MVC** and expl
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | C#, Java, Python, C++, C, JavaScript |
-| **Frameworks & Web** | ASP.NET Core MVC, Entity Framework Core, JSP, HTML5, CSS3, Bootstrap |
+| **Languages** | C#, Python, C++, C, |
+| **Frameworks & Web** | ASP.NET Core MVC, Entity Framework Core, |
 | **Databases** | Microsoft SQL Server, MySQL |
 | **Tools & Servers** | Git, GitHub, Visual Studio, Apache Tomcat |
 
@@ -40,7 +40,3 @@ Building scalable enterprise web applications with **ASP.NET Core MVC** and expl
 - Implemented **Identity-Based Encryption (IBE)** and **Proxy Re-Encryption (PRE)** so a semi-trusted cloud proxy transforms ciphertext between authorized users without exposing plaintext keys.
 - Integrated tamper-evident audit logging concepts alongside a **Java / JSP / MySQL** web portal deployed on **Apache Tomcat**.
 
-#### 2. [Blood Bank Management System](/pradhap-raja/blood-bank-management-system)
-> *End-to-end healthcare inventory and donor management web application.*
-- Built donor registration, real-time blood group stock tracking, and hospital request fulfillment workflows using **ASP.NET Core MVC**, **C#**, and **Entity Framework Core**.
-- Designed responsive administrative dashboards with **Bootstrap** and **Microsoft SQL Server**.
