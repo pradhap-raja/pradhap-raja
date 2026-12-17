@@ -35,7 +35,7 @@ Building scalable enterprise web applications with **ASP.NET Core MVC** and expl
 
 ### 🚀 Featured Projects
 
-#### 1. [Proxy Re-Encryption Based Secure IoT-Cloud Data Sharing]([/pradhap-raja/Proxy-Re-Encryption-Project](https://github.com/pradhap-raja/Proxy-Re-Encryption-Project))
+#### 1. [Proxy Re-Encryption Based Secure IoT-Cloud Data Sharing]
 > *Cryptographic access-control system for secure data delegation in untrusted cloud environments.*
 - Implemented **Identity-Based Encryption (IBE)** and **Proxy Re-Encryption (PRE)** so a semi-trusted cloud proxy transforms ciphertext between authorized users without exposing plaintext keys.
 - Integrated tamper-evident audit logging concepts alongside a **Java / JSP / MySQL** web portal deployed on **Apache Tomcat**.
